@@ -1,4 +1,4 @@
-const API_URL = 'http://127.0.0.1:8000'; 
+const API_URL = 'https://three60down-api-v1-1-1.onrender.com'; 
 
 // DOM Elements
 const appContainer = document.getElementById('appContainer');
